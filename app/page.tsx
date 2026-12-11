@@ -124,12 +124,12 @@ export default function Home() {
 
             {/* Custom Link Button */}
             <a
-              href="https://sbro.dev/download-suvenir" 
+              href="https://sbro.dev/suvenir-app/"
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-semibold text-sm transition-all shadow-lg shadow-purple-600/25 flex items-center gap-2"
             >
-              Explore Suvenir
+              Suvenir – a TikTok-style photo gallery app
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
               </svg>

@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Andrea Sbrogio'",
-  description: "Andrea Sbrogio' portfolio",
+  title: "Andrea Sbrogiò",
+  description: "Andrea Sbrogiò's portfolio",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
